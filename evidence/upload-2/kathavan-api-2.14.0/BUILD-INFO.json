@@ -1,0 +1,9 @@
+{
+  "name": "kathavan-api",
+  "version": "2.14.0",
+  "built_at": "2026-11-27T13:20:05+00:00",
+  "build_id": "01cb7424-9215-4834-88ae-9722eff3096a",
+  "builder": "ci@build-runner-02",
+  "python": "3.10.12 (main, Nov 20 2023, 15:14:05) [GCC 11.4.0]",
+  "source_root": "/home/ci/work/kathavan-api/kathavan-api"
+}

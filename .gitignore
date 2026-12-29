@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Generated build artifacts
+repo/build/
+repo/dist/
+
+# Local configuration
+repo/config/local-overrides.json
+
+# IDE settings
+.vscode/
+.idea/
+evidence/upload-1/kathavan-api-2.14.0/config/local-overrides.json
+evidence/upload-1/kathavan-api-2.14.0.tar.gz
